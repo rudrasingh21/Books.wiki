@@ -1,0 +1,1 @@
+[Head First 1st Edition](https://doc.lagout.org/programmation/python/Head%20First%20Python%20%5BBarry%202010-11%5D.pdf)
