@@ -1,0 +1,1 @@
+[Head First 2nd Edition](http://file.allitebooks.com/20161128/Head%20First%20Python,%202nd%20Edition.pdf)
